@@ -1,1 +1,2 @@
 First version of the feature
+second line of the feature
